@@ -1,5 +1,7 @@
 # VectorData Studio MCP Server (`vectordata-mcp-server`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-hidayat-io-vectordata-mcp-server-a107c7dd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-hidayat-io-vectordata-mcp-server-a107c7dd)
+
 Official MIT-licensed **Model Context Protocol (MCP)** stdio server exposing all **30 zero-browser VectorData Studio Apify Actors** for B2B enrichment, SEO/GEO auditing, e-commerce intelligence, RAG knowledge ingestion, developer due diligence, and research monitoring.
 
 - **Documentation Hub:** [https://hidayat-io.github.io/vectordata-hub/](https://hidayat-io.github.io/vectordata-hub/)
